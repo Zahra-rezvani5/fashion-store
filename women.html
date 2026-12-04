@@ -1,0 +1,1125 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./src/css/output.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.3.0/swiper-bundle.min.css">
+</head>
+
+<body>
+<div class="w-full">
+
+  <div class="w-full max-w-360 mx-auto">
+
+    <!-- menu -->
+      <div class="h-auto md:h-20 lg:h-16.25">
+
+        <div class="max-w-330 h-full mx-auto flex flex-col md:flex-row justify-between items-center gap-y-4 relative">
+
+          <!-- logo -->
+          <div>
+            <a href="./index.html">
+            <img
+              class="md:mr-5 lg:mr-0 xl:mr-5"
+              src="./src/images/logo/Logo (1).png"
+              alt="Logo"
+            >
+            </a>
+          </div>
+
+          <!-- navigation -->
+          <div class="w-fit h-full">
+            <nav class="w-full h-full flex flex-col sm:flex-row items-center gap-x-5">
+
+              <div><a href="./women.html" class="font-sans font-bold">زنانه</a></div>
+              <div><a href="#" class="font-sans font-bold">مردانه</a></div>
+              <div><a href="#" class="font-sans font-bold">درباره ما</a></div>
+              <div><a href="#" class="font-sans font-bold">تماس با ما</a></div>
+
+            </nav>
+          </div>
+
+<!-- icons -->
+<div class="flex flex-row flex-nowrap items-center gap-x-5 md:ml-5 lg:ml-0 xl:ml-5">
+
+  <!-- Search -->
+  <img
+    class="shrink-0"
+    src="./src/users/Search.png"
+    alt="Search"
+  >
+
+  <!-- User -->
+  <div class="shrink-0">
+
+    <img
+      src="./src/users/User Alt (2).png"
+      alt="User"
+      onclick="
+        document.getElementById('user-menu').classList.toggle('hidden');
+        document.getElementById('overlay').classList.toggle('hidden');
+      "
+      class="cursor-pointer shrink-0"
+    >
+
+    <div
+      id="overlay"
+      onclick="
+        document.getElementById('user-menu').classList.add('hidden');
+        this.classList.add('hidden');
+      "
+      class="hidden fixed inset-0 bg-black/30 z-40">
+    </div>
+
+    <div
+      id="user-menu"
+      class="hidden fixed top-20 left-1/2 -translate-x-1/2 lg:w-146.75 md:w-130 md:h-92 h-auto w-[calc(100vw-48px)] lg:h-113.5 bg-white z-50">
+
+      <div class="lg:w-138.75 md:w-120 md:h-90 w-full h-auto lg:h-97.5 lg:my-8 md:my-8 my-3 mx-auto px-3 md:px-0 flex flex-col justify-start items-start">
+
+        <p class="text-[#525252] font-sans font-bold mx-auto text-center lg:text-[20px] md:text-[18px] text-[15px]">
+          خوش آمدید
+        </p>
+
+        <div class="w-full md:h-40 h-auto lg:h-51 flex flex-col lg:mt-8 md:mt-6 mt-3">
+
+          <input class="border-[#B8B8B8] border lg:h-10.5 md:h-10.5 h-8 lg:w-138.5 md:w-120 w-full pr-4 md:pr-6 text-[#A3A3A3] font-sans lg:text-[16px] md:text-[16px] text-[12px]" type="text" placeholder="شماره همراه">
+
+          <input class="border-[#B8B8B8] border lg:h-10.5 md:h-10.5 h-8 lg:w-138.5 md:w-120 w-full mt-2 md:mt-4 pr-4 md:pr-6 text-[#A3A3A3] font-sans lg:text-[16px] md:text-[16px] text-[12px]" type="text" placeholder="کلمه عبور">
+
+          <p class="text-[11px] md:text-[14px] font-sans text-[#B8B8B8] underline mt-1 md:mt-2">
+            کلمه عبور خود را فراموش کرده‌اید؟
+          </p>
+
+          <button class="group w-full h-8 md:h-11.5 border border-[#3D3D3D] hover:bg-[#3D3D3D] flex items-center justify-center mt-3 md:mt-6">
+            <p class="text-[12px] md:text-[14px] font-bold font-sans text-[#3D3D3D] group-hover:text-[#F5F5F5]">
+              ورود
+            </p>
+          </button>
+
+        </div>
+
+        <div class="flex w-full h-auto flex-row items-center lg:mt-8 md:mt-5 mt-3">
+          <div class="flex-1 h-[0.75px] bg-[#7A7A7A]"></div>
+
+          <p class="font-sans mx-3 md:mx-4 text-[10px] md:text-[12px] text-[#7A7A7A] whitespace-nowrap">
+            ورود از طریق
+          </p>
+
+          <div class="flex-1 h-[0.75px] bg-[#7A7A7A]"></div>
+        </div>
+
+        <div class="w-full h-8 md:h-10 lg:mt-8 md:mt-5 mt-3 mx-auto flex flex-row items-center justify-center gap-x-2 md:gap-x-3.75 mb-2 lg:mb-0 md:mb-0">
+
+          <div class="flex-1 min-w-0 lg:w-67.5 md:w-auto w-auto h-8 md:h-10 border border-[#B8B8B8] flex justify-center items-center gap-x-1 md:gap-x-2">
+            <p class="text-[10px] md:text-[12px] font-sans text-[#7A7A7A] whitespace-nowrap">
+              ورود با گوگل
+            </p>
+            <img class="w-3 h-3 md:w-auto md:h-auto object-contain" src="./src/images/payment/google.png" alt="آیکون گوگل">
+          </div>
+
+          <div class="flex-1 min-w-0 lg:w-67.5 md:w-auto w-auto h-8 md:h-10 border border-[#B8B8B8] flex justify-center items-center gap-x-1 md:gap-x-2">
+            <p class="text-[10px] md:text-[12px] font-sans text-[#7A7A7A] whitespace-nowrap">
+              ورود با ایمیل
+            </p>
+            <img class="w-3 h-3 md:w-auto md:h-auto object-contain" src="./src/images/payment/Envelope.png" alt="آیکون ایمیل">
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Drawer سبد خرید -->
+  <div class="drawer drawer-end w-fit shrink-0">
+
+    <input type="checkbox" id="my-drawer-5" class="drawer-toggle">
+
+    <!-- آیکون سبد خرید -->
+    <div class="drawer-content w-fit">
+      <label for="my-drawer-5" class="cursor-pointer">
+        <img
+          class="shrink-0"
+          src="./src/users/Shopping Cart.png"
+          alt="آیکون خرید"
+        >
+      </label>
+    </div>
+
+    <!-- پنل سبد خرید -->
+    <div class="drawer-side">
+
+      <label for="my-drawer-5" aria-label="بستن سبد خرید" class="drawer-overlay"></label>
+
+      <ul class="bg-[#FFFFFF] min-h-full w-92.75 pt-0 pr-0 flex flex-col md:w-95">
+
+        <!-- نوار بالای سبد خرید -->
+        <li class="w-full h-11.5 bg-[#CCCCCC] flex flex-row items-center justify-between">
+
+          <div class="flex flex-row mr-6 gap-x-1.5 items-center">
+            <img class="w-4 h-4 object-contain" src="./src/images/icons/arrow-right.png" alt="">
+
+            <p class="text-[14px] text-[#525252] font-sans font-bold">
+              ادامه خرید
+            </p>
+          </div>
+
+          <label for="my-drawer-5" class="ml-6 flex items-center cursor-pointer">
+            <img class="w-auto h-auto object-contain" src="./src/images/icons/x.png" alt="بستن">
+          </label>
+
+        </li>
+
+        <!-- محصول اول -->
+        <li>
+          <div class="lg:w-84.75 max-w-90 h-auto lg:h-36.5 my-6 mx-4 gap-x-4 flex flex-row">
+
+            <div class="lg:w-24 w-36 h-auto lg:h-32.5">
+              <img src="./src/images/product1/product1.png" alt="کت بلند پشمی طوسی">
+            </div>
+
+            <div class="lg:w-56.75 w-50 h-30 lg:h-32.5 lg:gap-y-11.5 gap-y-24 flex flex-row flex-wrap">
+
+              <div class="flex flex-row lg:justify-between justify-center lg:gap-x-30 gap-x-10">
+
+                <div class="flex flex-col">
+                  <p class="text-[14px] font-sans font-bold text-[#525252]">کت بلند پشمی</p>
+                  <p class="text-[12px] font-sans text-[#7A7A7A]">سایز: M</p>
+                </div>
+
+                <img class="lg:w-3 lg:h-3 w-4 h-4 object-contain mt-1 lg:mt-0" src="./src/images/icons/Trash Alt.png" alt="حذف کردن">
+
+              </div>
+
+              <div class="flex flex-row lg:gap-x-5 gap-x-5 md:mx-auto justify-between">
+
+                <div class="drawer-button btn flex flex-row items-center justify-center lg:gap-x-5 gap-x-3 text-[#3D3D3D] bg-white w-16 lg:w-18.25 h-8 lg:h-5.5 border border-[#3D3D3D] lg:mt-5 lg:min-w-0">
+                  <img class="w-2 h-2 object-contain" src="./src/images/icons/03.png" alt="">
+                  <img class="w-2 h-2 object-contain" src="./src/images/icons/01 (4).png" alt="">
+                  <img class="w-2 h-2 object-contain" src="./src/images/icons/02.png" alt="">
+                </div>
+
+                <div class="flex flex-col gap-y-1 whitespace-nowrap">
+                  <p class="text-[10px] lg:text-[12px] font-sans text-[#8F8F8F] line-through">۴٬۲۰۰٬۰۰۰ تومان</p>
+                  <p class="text-[14px] lg:text-[16px] font-sans text-[#D71F1F]">۳٬۸۰۰٬۰۰۰ تومان</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <hr class="lg:w-84.75 xl:w-85 md:w-88 w-85 border-t mx-auto border-[#B8B8B8]">
+
+        <!-- محصول دوم -->
+        <li>
+          <div class="lg:w-84.75 max-w-90 h-auto lg:h-36.5 my-6 mx-4 gap-x-4 flex flex-row">
+
+            <div class="lg:w-24 w-36 h-auto lg:h-32.5">
+              <img src="./src/images/women02/4.png" alt="پلیور یقه اسکی">
+            </div>
+
+            <div class="lg:w-56.75 w-50 h-30 lg:h-32.5 lg:gap-y-11.5 gap-y-24 flex flex-row flex-wrap">
+
+              <div class="flex flex-row lg:justify-between justify-center lg:gap-x-30 gap-x-10">
+
+                <div class="flex flex-col">
+                  <p class="text-[14px] font-sans font-bold text-[#525252]">پلیور یقه اسکی</p>
+                  <p class="text-[12px] font-sans text-[#7A7A7A]">سایز: M</p>
+                </div>
+
+                <img class="lg:w-3 lg:h-3 w-4 h-4 object-contain mt-1 lg:mt-0" src="./src/images/icons/Trash Alt.png" alt="حذف کردن">
+
+              </div>
+
+              <div class="flex flex-row lg:gap-x-5 gap-x-5 md:mx-auto md:gap-x-3 justify-between">
+
+                <div class="drawer-button btn flex flex-row items-center justify-center lg:gap-x-5 gap-x-3 text-[#3D3D3D] bg-white w-16 lg:w-18.25 h-8 lg:h-5.5 border border-[#3D3D3D] lg:mt-5 lg:min-w-0 md:ml-5">
+                  <img class="w-2 h-2 object-contain" src="./src/images/icons/03.png" alt="">
+                  <img class="w-2 h-2 object-contain" src="./src/images/icons/01 (4).png" alt="">
+                  <img class="w-2 h-2 object-contain" src="./src/images/icons/02.png" alt="">
+                </div>
+
+                <div class="flex flex-col gap-y-1 whitespace-nowrap">
+                  <p class="text-[10px] lg:text-[12px] font-sans text-[#8F8F8F] line-through">۱٬۷۵۰٬۰۰۰ تومان</p>
+                  <p class="text-[14px] lg:text-[16px] font-sans text-[#D71F1F]">۱٬۲۰۰٬۰۰۰ تومان</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <hr class="lg:w-84.75 xl:w-85 w-85 md:w-88 border-t mx-auto border-[#B8B8B8]">
+
+        <!-- جمع و دکمه خرید -->
+        <li class="lg:mt-114.75 mt-18 md:mt-130 xl:mt-48">
+
+          <div class="flex flex-row lg:w-84.75 w-80 h-7 mx-6 lg:h-7.5 justify-between lg:mx-auto lg:mb-0 mb-3">
+
+            <p class="lg:text-[18px] font-sans font-bold text-[#3D3D3D]">
+              جمع:
+            </p>
+
+            <p class="lg:text-[14px] font-sans font-bold text-[#3D3D3D]">
+              ۴٬۹۴۰٬۰۰۰ تومان
+            </p>
+
+          </div>
+
+          <button class="lg:mt-6 lg:w-84.5 w-80 h-12 mx-6 lg:h-12.5 bg-[#666666] text-[#F5F5F5] lg:text-[16px] font-sans font-bold lg:mx-4 lg:mb-6">
+            خرید
+          </button>
+
+        </li>
+
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+
+  </ul>
+</div>
+   
+
+</div>
+ <!-- menu -->
+
+
+    <!-- slider -->
+    <div class="slider max-w-360 h-178.25 bg-[#0B0B0B] flex flex-col justify-center items-center md:h-150">
+
+      <div class="w-fit md:w-205">
+        <h2 class="lg:text-[64px] xl:text-[60px] md:text-[52px] text-[32px] text-white font-bold text-center font-sans">
+          black friday
+        </h2>
+
+        <h2 class="lg:text-[48px] xl:text-[44px] md:text-[40px] text-[24px] text-white font-bold text-center font-sans mt-4 mb-4">
+          جعبه سیاه
+        </h2>
+
+        <h2 class="lg:text-[28px] xl:text-[24px] md:text-[22px] text-[16px] text-white font-bold text-center font-sans md:mt-4">
+          %30 تا 50% تخفیف روی تمامی محصولات
+        </h2>
+      </div>
+
+      <div class="flex flex-row mt-35.25 lg:gap-4 gap-x-2">
+        <a href="#" class="flex justify-center items-center xl:w-70 lg:w-77.5 w-40 h-15 bg-amber-50 text-[#3D3D3D] font-sans font-bold lg:text-[20px] md:text-[15px] text-[15px] mx-auto xl:text-[15px]">
+          مشاهده محصولات
+        </a>
+      </div>
+
+    </div>
+    <!-- slider -->
+
+
+    <!-- women and men -->
+    <div class="w-full max-w-360 mx-auto lg:px-4 px-10 lg:py-20 py-15">
+
+      <div class="w-full max-w-350 flex lg:flex-row flex-col lg:gap-x-6 gap-y-2 mx-auto md:flex-row md:gap-x-5">
+
+        <div class="w-full md:w-[calc((100%-40px)/3)] lg:w-[calc((100%-48px)/3)] relative">
+          <img class="w-full h-auto object-contain" src="./src/images/women01/1.png" alt="جدیدترین محصولات">
+          <p class="font-sans font-bold lg:text-[18px] text-[12px] text-[#ffffff] absolute bottom-6 left-6">
+            جدیدترین محصولات
+          </p>
+        </div>
+
+        <div class="w-full md:w-[calc((100%-40px)/3)] lg:w-[calc((100%-48px)/3)] relative">
+          <img class="w-full h-auto object-contain" src="./src/images/women01/2.png" alt="لباس های زمستانه زنانه">
+          <p class="font-sans font-bold lg:text-[18px] text-[12px] text-[#ffffff] absolute bottom-6 left-6">
+            لباس‌های زمستانه
+          </p>
+        </div>
+
+        <div class="w-full md:w-[calc((100%-40px)/3)] lg:w-[calc((100%-48px)/3)] relative">
+          <img class="w-full h-auto object-contain" src="./src/images/women01/3.png" alt="لباس های مجلسی">
+          <p class="font-sans font-bold lg:text-[18px] text-[12px] text-[#ffffff] absolute bottom-6 left-6">
+            لباس های مجلسی
+          </p>
+        </div>
+
+      </div>
+    </div>
+    <!-- women and men -->
+
+
+    <!-- بخش لباس‌های زمستانه -->
+<div class="w-full max-w-360 mx-auto font-bold flex flex-col items-center gap-y-10">
+
+  <div class="w-[calc(100%-40px)] flex flex-row justify-start ">
+    <a href="#" class="font-sans text-black lg:text-[20px] text-[18px] font-bold">
+      لباسهای زمستانه
+    </a>
+  </div>
+
+  <div
+    id="clothes-slider"
+    dir="rtl"
+    class="w-full box-border flex flex-row flex-nowrap justify-start lg:justify-center overflow-x-auto lg:overflow-x-hidden overflow-y-hidden touch-pan-x gap-x-4 px-4 md:gap-x-4 lg:gap-x-5 xl:gap-x-6 lg:mb-0 mb-7 md:w-full md:px-4 md:mb-10"
+  >
+
+    <!-- محصول اول -->
+    <div class="w-52 min-w-52 md:w-60 md:max-w-60 lg:max-w-none shrink-0 lg:w-[calc((100%-72px)/4)] lg:min-w-0 flex flex-col">
+
+      <div class="w-52 md:w-60 md:max-w-60 lg:max-w-none lg:w-full flex flex-col group relative">
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover group-hover:hidden"
+          src="./src/images/women02/1.png"
+          alt="پلیور یقه بلند سفید"
+        >
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover hidden group-hover:block"
+          src="./src/images/women02/01.png"
+          alt="پلیور یقه بلند سفید"
+        >
+
+        <div class="w-52 md:w-56 lg:w-full">
+          <div class="w-52 md:w-60 lg:w-full relative flex justify-center group/size">
+
+            <button class="w-48 md:w-56 lg:w-[90%] h-10 bg-[#FFFFFF] font-sans font-bold text-[#3D3D3D] lg:text-[14px] text-[13px] text-center hidden group-hover:block group-hover/size:hidden absolute bottom-4 justify-center">
+              مشاهده محصول
+            </button>
+
+            <div class="w-48 md:w-56 lg:w-[90%] justify-center items-center h-10 bg-[#FFFFFF] hidden group-hover/size:flex absolute bottom-4 gap-x-5 lg:gap-x-8">
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XL</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">L</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">M</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">S</button>
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XS</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <a href="#" class="text-black lg:text-[16px] text-[17px] font-sans font-bold mt-4">
+          پلیور یقه بلند سفید
+        </a>
+
+        <div class="flex flex-row gap-x-2 flex-nowrap justify-between w-52 md:w-60 lg:w-full mt-4">
+          <a href="#" class="text-[#D71F1F] lg:text-[16px] text-[12px] font-bold font-sans whitespace-nowrap">
+            ۱٬۷۰۰٬۰۰۰ تومان
+          </a>
+
+          <a href="#" class="font-sans text-[#8F8F8F] lg:text-[12px] text-[10px] font-bold whitespace-nowrap mt-1 line-through">
+            ۲٬۵۰۰٬۰۰۰ تومان
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- محصول دوم -->
+    <div class="w-52 min-w-52 md:w-60 md:max-w-60 lg:max-w-none shrink-0 lg:w-[calc((100%-72px)/4)] lg:min-w-0 flex flex-col">
+
+      <div class="w-52 md:w-60 md:max-w-60 lg:max-w-none lg:w-full flex flex-col group relative">
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover group-hover:hidden"
+          src="./src/images/women02/2.png"
+          alt="پلیور راه راه وینتج"
+        >
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover hidden group-hover:block"
+          src="./src/images/women02/02.png"
+          alt="پلیور راه راه وینتج"
+        >
+
+        <div class="w-52 md:w-56 lg:w-full">
+          <div class="w-52 md:w-60 lg:w-full relative flex justify-center group/size">
+
+            <button class="w-48 md:w-56 lg:w-[90%] h-10 bg-[#FFFFFF] font-sans font-bold text-[#3D3D3D] lg:text-[14px] text-[13px] text-center hidden group-hover:block group-hover/size:hidden absolute bottom-4 justify-center">
+              مشاهده محصول
+            </button>
+
+            <div class="w-48 md:w-56 lg:w-[90%] justify-center items-center h-10 bg-[#FFFFFF] hidden group-hover/size:flex absolute bottom-4 gap-x-5 lg:gap-x-8">
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XL</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">L</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">M</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">S</button>
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XS</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <a href="#" class="text-black lg:text-[16px] text-[17px] font-sans font-bold mt-4">
+          پلیور راه راه وینتج
+        </a>
+
+        <div class="flex flex-row gap-x-2 flex-nowrap justify-between w-52 md:w-60 lg:w-full mt-4">
+          <a href="#" class="text-[#D71F1F] lg:text-[16px] text-[12px] font-bold font-sans whitespace-nowrap">
+            ۱٬۱۴۰٬۰۰۰ تومان
+          </a>
+
+          <a href="#" class="font-sans text-[#8F8F8F] lg:text-[12px] text-[10px] font-bold whitespace-nowrap mt-1 line-through">
+            ۱٬۶۰۰٬۰۰۰ تومان
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- محصول سوم -->
+    <div class="w-52 min-w-52 md:w-60 md:max-w-60 lg:max-w-none shrink-0 lg:w-[calc((100%-72px)/4)] lg:min-w-0 flex flex-col">
+
+      <div class="w-52 md:w-60 md:max-w-60 lg:max-w-none lg:w-full flex flex-col group relative">
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover group-hover:hidden"
+          src="./src/images/women02/3.png"
+          alt="بافت دکمه دار"
+        >
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover hidden group-hover:block"
+          src="./src/images/women02/03.png"
+          alt="بافت دکمه دار"
+        >
+
+        <div class="w-52 md:w-56 lg:w-full">
+          <div class="w-52 md:w-60 lg:w-full relative flex justify-center group/size">
+
+            <button class="w-48 md:w-56 lg:w-[90%] h-10 bg-[#FFFFFF] font-sans font-bold text-[#3D3D3D] lg:text-[14px] text-[13px] text-center hidden group-hover:block group-hover/size:hidden absolute bottom-4 justify-center">
+              مشاهده محصول
+            </button>
+
+            <div class="w-48 md:w-56 lg:w-[90%] justify-center items-center h-10 bg-[#FFFFFF] hidden group-hover/size:flex absolute bottom-4 gap-x-5 lg:gap-x-8">
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XL</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">L</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">M</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">S</button>
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XS</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <a href="#" class="text-black lg:text-[16px] text-[17px] font-sans font-bold mt-4">
+          بافت دکمه‌دار
+        </a>
+
+        <div class="flex flex-row gap-x-2 flex-nowrap justify-between w-52 md:w-60 lg:w-full mt-4">
+          <a href="#" class="text-[#D71F1F] lg:text-[16px] text-[12px] font-bold font-sans whitespace-nowrap">
+            ۱٬۶۰۰٬۰۰۰ تومان
+          </a>
+
+          <a href="#" class="font-sans text-[#8F8F8F] lg:text-[12px] text-[10px] font-bold whitespace-nowrap mt-1 line-through">
+            ۲٬۲۰۰٬۰۰۰ تومان
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- محصول چهارم -->
+    <div class="w-52 min-w-52 md:w-60 md:max-w-60 lg:max-w-none shrink-0 lg:w-[calc((100%-72px)/4)] lg:min-w-0 flex flex-col">
+
+      <div class="w-52 md:w-60 md:max-w-60 lg:max-w-none lg:w-full flex flex-col group relative">
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover group-hover:hidden"
+          src="./src/images/women02/4.png"
+          alt="پلیور یقه اسکی شکلاتی"
+        >
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover hidden group-hover:block"
+          src="./src/images/women02/04.png"
+          alt="پلیور یقه اسکی شکلاتی"
+        >
+
+        <div class="w-52 md:w-56 lg:w-full">
+          <div class="w-52 md:w-60 lg:w-full relative flex justify-center group/size">
+
+            <button class="w-48 md:w-56 lg:w-[90%] h-10 bg-[#FFFFFF] font-sans font-bold text-[#3D3D3D] lg:text-[14px] text-[13px] text-center hidden group-hover:block group-hover/size:hidden absolute bottom-4 justify-center">
+              مشاهده محصول
+            </button>
+
+            <div class="w-48 md:w-56 lg:w-[90%] justify-center items-center h-10 bg-[#FFFFFF] hidden group-hover/size:flex absolute bottom-4 gap-x-5 lg:gap-x-8">
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XL</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">L</button>
+              <a href="./product2.html" class="text-4 text-[#3D3D3D] font-sans font-bold">M</a>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">S</button>
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XS</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <a href="#" class="text-black lg:text-[16px] text-[17px] font-sans font-bold mt-4">
+          پلیور یقه اسکی
+        </a>
+
+        <div class="flex flex-row gap-x-2 flex-nowrap justify-between w-52 md:w-60 lg:w-full mt-4">
+          <a href="#" class="text-[#D71F1F] lg:text-[16px] text-[12px] font-bold font-sans whitespace-nowrap">
+            ۱٬۲۰۰٬۰۰۰ تومان
+          </a>
+
+          <a href="#" class="font-sans text-[#8F8F8F] lg:text-[12px] text-[10px] font-bold whitespace-nowrap mt-1 line-through">
+            ۱۷٬۵۰۰٬۰۰۰ تومان
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- پایان لباس‌های زمستانه -->
+
+
+    <!-- بخش اکسسوری زمستانه -->
+    
+<div class="w-full max-w-360 mx-auto font-bold flex flex-col items-center gap-y-10 lg:mt-10 md:mt-10 mt-5">
+
+  <div class="w-[calc(100%-40px)] flex flex-row justify-start  lg:mt-10">
+    <a href="#" class="font-sans text-black lg:text-[20px] text-[18px] font-bold">
+      اکسسوری زمستانه
+    </a>
+  </div>
+
+  <div
+    id="winter-slider"
+    dir="rtl"
+    class="w-full box-border flex flex-row flex-nowrap justify-start lg:justify-center overflow-x-auto lg:overflow-x-hidden overflow-y-hidden touch-pan-x gap-x-4 px-4 md:gap-x-4 lg:gap-x-5 xl:gap-x-6 lg:mb-0 mb-7 md:w-full md:px-4 md:mb-10"
+  >
+
+    <!-- محصول اول -->
+    <div class="w-52 min-w-52 md:w-60 md:max-w-60 lg:max-w-none shrink-0 lg:w-[calc((100%-72px)/4)] lg:min-w-0 flex flex-col">
+
+      <div class="w-52 md:w-60 md:max-w-60 lg:max-w-none lg:w-full flex flex-col group relative">
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover group-hover:hidden"
+          src="./src/images/winter01/1.png"
+          alt="دستکش چرمی مشکی"
+        >
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover hidden group-hover:block"
+          src="./src/images/winter01/01.png"
+          alt="دستکش چرمی مشکی"
+        >
+
+        <div class="w-52 md:w-56 lg:w-full">
+          <div class="w-52 md:w-60 lg:w-full relative flex justify-center group/size">
+
+            <button class="w-48 md:w-56 lg:w-[90%] h-10 bg-[#FFFFFF] font-sans font-bold text-[#3D3D3D] lg:text-[14px] text-[13px] text-center hidden group-hover:block group-hover/size:hidden absolute bottom-4 justify-center">
+              مشاهده محصول
+            </button>
+
+            <div class="w-48 md:w-56 lg:w-[90%] justify-center items-center h-10 bg-[#FFFFFF] hidden group-hover/size:flex absolute bottom-4 gap-x-5 lg:gap-x-8">
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XL</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">L</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">M</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">S</button>
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XS</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <a href="#" class="text-black lg:text-[16px] text-[17px] font-sans font-bold mt-4">
+          دستکش چرمی
+        </a>
+
+        <div class="flex flex-row gap-x-2 flex-nowrap justify-between w-52 md:w-60 lg:w-full mt-4">
+          <a href="#" class="text-[#D71F1F] lg:text-[16px] text-[12px] font-bold font-sans whitespace-nowrap">
+            ۱٬۲۰۰٬۰۰۰ تومان
+          </a>
+
+          <a href="#" class="font-sans text-[#8F8F8F] lg:text-[12px] text-[10px] font-bold whitespace-nowrap mt-1 line-through">
+            ۱٬۷۰۰٬۰۰۰ تومان
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- محصول دوم -->
+    <div class="w-52 min-w-52 md:w-60 md:max-w-60 lg:max-w-none shrink-0 lg:w-[calc((100%-72px)/4)] lg:min-w-0 flex flex-col">
+
+      <div class="w-52 md:w-60 md:max-w-60 lg:max-w-none lg:w-full flex flex-col group relative">
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover group-hover:hidden"
+          src="./src/images/winter01/2.png"
+          alt="دستکش چرمی سبز یشمی"
+        >
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover hidden group-hover:block"
+          src="./src/images/winter01/02.png"
+          alt="دستکش چرمی سبز یشمی"
+        >
+
+        <div class="w-52 md:w-56 lg:w-full">
+          <div class="w-52 md:w-60 lg:w-full relative flex justify-center group/size">
+
+            <button class="w-48 md:w-56 lg:w-[90%] h-10 bg-[#FFFFFF] font-sans font-bold text-[#3D3D3D] lg:text-[14px] text-[13px] text-center hidden group-hover:block group-hover/size:hidden absolute bottom-4 justify-center">
+              مشاهده محصول
+            </button>
+
+            <div class="w-48 md:w-56 lg:w-[90%] justify-center items-center h-10 bg-[#FFFFFF] hidden group-hover/size:flex absolute bottom-4 gap-x-5 lg:gap-x-8">
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XL</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">L</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">M</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">S</button>
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XS</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <a href="#" class="text-black lg:text-[16px] text-[17px] font-sans font-bold mt-4">
+          دستکش چرمی
+        </a>
+
+        <div class="flex flex-row gap-x-2 flex-nowrap justify-between w-52 md:w-60 lg:w-full mt-4">
+          <a href="#" class="text-[#D71F1F] lg:text-[16px] text-[12px] font-bold font-sans whitespace-nowrap">
+            ۱٬۲۰۰٬۰۰۰ تومان
+          </a>
+
+          <a href="#" class="font-sans text-[#8F8F8F] lg:text-[12px] text-[10px] font-bold whitespace-nowrap mt-1 line-through">
+            ۱٬۷۰۰٬۰۰۰ تومان
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- محصول سوم -->
+    <div class="w-52 min-w-52 md:w-60 md:max-w-60 lg:max-w-none shrink-0 lg:w-[calc((100%-72px)/4)] lg:min-w-0 flex flex-col">
+
+      <div class="w-52 md:w-60 md:max-w-60 lg:max-w-none lg:w-full flex flex-col group relative">
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover group-hover:hidden"
+          src="./src/images/winter01/3.png"
+          alt="دستکش پشمی آبی تیره"
+        >
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover hidden group-hover:block"
+          src="./src/images/winter01/03.png"
+          alt="دستکش پشمی آبی تیره"
+        >
+
+        <div class="w-52 md:w-56 lg:w-full">
+          <div class="w-52 md:w-60 lg:w-full relative flex justify-center group/size">
+
+            <button class="w-48 md:w-56 lg:w-[90%] h-10 bg-[#FFFFFF] font-sans font-bold text-[#3D3D3D] lg:text-[14px] text-[13px] text-center hidden group-hover:block group-hover/size:hidden absolute bottom-4 justify-center">
+              مشاهده محصول
+            </button>
+
+            <div class="w-48 md:w-56 lg:w-[90%] justify-center items-center h-10 bg-[#FFFFFF] hidden group-hover/size:flex absolute bottom-4 gap-x-5 lg:gap-x-8">
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XL</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">L</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">M</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">S</button>
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XS</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <a href="#" class="text-black lg:text-[16px] text-[17px] font-sans font-bold mt-4">
+          دستکش پشمی
+        </a>
+
+        <div class="flex flex-row gap-x-2 flex-nowrap justify-between w-52 md:w-60 lg:w-full mt-4">
+          <a href="#" class="text-[#D71F1F] lg:text-[16px] text-[12px] font-bold font-sans whitespace-nowrap">
+            ۹۵۰٬۰۰۰ تومان
+          </a>
+
+          <a href="#" class="font-sans text-[#8F8F8F] lg:text-[12px] text-[10px] font-bold whitespace-nowrap mt-1 line-through">
+            ۱٬۳۰۰٬۰۰۰ تومان
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- محصول چهارم -->
+    <div class="w-52 min-w-52 md:w-60 md:max-w-60 lg:max-w-none shrink-0 lg:w-[calc((100%-72px)/4)] lg:min-w-0 flex flex-col">
+
+      <div class="w-52 md:w-60 md:max-w-60 lg:max-w-none lg:w-full flex flex-col group relative">
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover group-hover:hidden"
+          src="./src/images/winter01/4.png"
+          alt="کلاه پشمی قهوه ای برنزی"
+        >
+
+        <img
+          class="w-52 md:w-60 md:max-w-60 lg:max-w-none h-80 md:h-100 lg:w-full lg:h-auto lg:aspect-[312/508] object-cover hidden group-hover:block"
+          src="./src/images/winter01/04.png"
+          alt="کلاه پشمی قهوه ای برنزی"
+        >
+
+        <div class="w-52 md:w-56 lg:w-full">
+          <div class="w-52 md:w-60 lg:w-full relative flex justify-center group/size">
+
+            <button class="w-48 md:w-56 lg:w-[90%] h-10 bg-[#FFFFFF] font-sans font-bold text-[#3D3D3D] lg:text-[14px] text-[13px] text-center hidden group-hover:block group-hover/size:hidden absolute bottom-4 justify-center">
+              مشاهده محصول
+            </button>
+
+            <div class="w-48 md:w-56 lg:w-[90%] justify-center items-center h-10 bg-[#FFFFFF] hidden group-hover/size:flex absolute bottom-4 gap-x-5 lg:gap-x-8">
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XL</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">L</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">M</button>
+              <button class="text-4 text-[#3D3D3D] font-sans font-bold">S</button>
+              <button class="text-4 text-[#CCCCCC] font-sans font-bold">XS</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col">
+        <a href="#" class="text-black lg:text-[16px] text-[17px] font-sans font-bold mt-4">
+          کلاه پشمی
+        </a>
+
+        <div class="flex flex-row gap-x-2 flex-nowrap justify-between w-52 md:w-60 lg:w-full mt-4">
+          <a href="#" class="text-[#D71F1F] lg:text-[16px] text-[12px] font-bold font-sans whitespace-nowrap">
+            ۸۰۰٬۰۰۰ تومان
+          </a>
+
+          <a href="#" class="font-sans text-[#8F8F8F] lg:text-[12px] text-[10px] font-bold whitespace-nowrap mt-1 line-through">
+            ۱٬۲۰۰٬۰۰۰ تومان
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+    <!-- پایان اکسسوری زمستانه -->
+
+
+    <!-- part3 -->
+    <div class="w-full max-w-360 mx-auto lg:mt-20 md:mt-20 mt-10">
+
+      <div class="w-full max-w-329.75 mx-auto bg-[#F5F5F5] flex flex-col lg:flex-row">
+
+        <div class="w-full lg:w-1/2 md:min-h-112.5 lg:min-h-200.75 flex items-start justify-center">
+          <img class="w-full md:h-150 object-top object-cover lg:h-full lg:object-cover" src="./src/images/women&man3/picture (4).png" alt="کالکشن ویژه زنانه">
+        </div>
+
+        <div class="w-full lg:w-1/2 min-w-0 flex flex-col justify-center py-10 px-6 lg:px-14">
+
+          <p class="font-sans font-bold lg:text-[27px] text-[20px] text-[#3D3D3D] mb-7.5">
+            لباس‌های مجلسی زنانه
+          </p>
+
+       <div class="swiper mySwiper w-full">
+
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/01.png" alt="دامن میدی ساتن زنانه به رنگ آبی تیره">
+          </div>
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/02.png" alt="پیراهن یک‌تکه ساتن زنانه به رنگ آبی تیره با قد میدی">
+          </div>
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/03.png" alt="جلیقه بافتنی یقه‌اسکی به رنگ خاکی">
+          </div>
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/04.png" alt="ست کت و شلوار زنانه طوسی با راه‌راه‌های سفید ظریف">
+          </div>
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/05.png" alt="دامن میدی ساتن زنانه به رنگ آبی تیره">
+          </div>
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/06.png" alt="پیراهن یک‌تکه ساتن زنانه به رنگ آبی تیره با قد میدی">
+          </div>
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/07.png" alt="جلیقه بافتنی یقه‌اسکی به رنگ خاکی">
+          </div>
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/08.png" alt="ست کت‌وشلوار زنانه طوسی با خطوط راه‌راه ظریف سفید">
+          </div>
+
+          <div class="swiper-slide">
+            <img class="block w-full h-auto" src="./src/images/women&man2/09.png" alt="پیراهن یک‌تکه ساتن زنانه به رنگ آبی تیره با قد میدی">
+          </div>
+
+        </div>
+      </div>
+
+          <a class="block mt-12.5 w-fit text-[14px] font-bold font-sans text-[#7A7A7A] mx-auto" href="#">
+            دیدن محصولات بیشتر
+          </a>
+
+        </div>
+
+      </div>
+    </div>
+    <!-- end part3 -->
+
+
+    <!-- part4 -->
+    <div class="w-full max-w-360 mx-auto lg:mt-20 md:mt-20 md:mb-20">
+
+      <div class="w-full max-w-329.75 mx-auto bg-[#F5F5F5] flex flex-col lg:flex-row">
+
+        <div class="w-full lg:w-1/2 min-w-0 order-2 lg:order-1 flex flex-col justify-center py-10 px-6 lg:px-14">
+
+          <p class="font-sans font-bold lg:text-[27px] text-[20px] text-[#3D3D3D] mb-7.5">
+            اکسسوری‌های زمستانه
+          </p>
+
+          <div class="swiper mySwiper02 w-full">
+            <div class="swiper-wrapper">
+
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/01.png" alt="بیگ اسکارف رنگی"></div>
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/02.png" alt="کلاه پشمی سفید"></div>
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/03.png" alt="دستکش چرمی سبز یشمی"></div>
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/04.png" alt="کیف مشکی دوشی"></div>
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/05.png" alt="بیگ اسکارف رنگی"></div>
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/06.png" alt="دستکش پشمی آبی تیره"></div>
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/07.png" alt="کیف مشکی دوشی"></div>
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/08.png" alt="دستکش چرمی سبز یشمی"></div>
+              <div class="swiper-slide"><img class="block w-full h-auto" src="./src/images/winter02/09.png" alt="کلاه پشمی سفید"></div>
+
+            </div>
+          </div>
+
+          <a class="block mt-12.5 w-fit text-[14px] font-bold font-sans text-[#7A7A7A] mx-auto" href="#">
+            دیدن محصولات بیشتر
+          </a>
+
+        </div>
+
+        <div class="w-full lg:w-1/2 order-1 lg:order-2 lg:min-h-200.75">
+          <img class="w-full md:h-150 object-cover object-center lg:h-full" src="./src/images/winter02/1.png" alt="بیگ اسکارف رنگی">
+        </div>
+
+      </div>
+    </div>
+    <!-- end part4 -->
+
+
+   <!-- footer -->
+      <div class="w-full lg:max-w-360 min-h-91.5 mx-auto flex flex-col md:flex-row md:flex-wrap lg:flex-row lg:py-20 py-10 bg-[#3D3D3D] lg:mt-20">
+
+        <div class="w-full max-w-330 mx-auto flex flex-col md:flex-row md:flex-wrap lg:flex-row items-center px-5 gap-y-10">
+
+
+          <!-- newsletter -->
+          <div class="w-full max-w-90 lg:mr-10 flex flex-col gap-y-4">
+
+            <a
+              class="w-full lg:text-[18px] text-[15px] lg:mx-auto mx-5 text-[#F5F5F5] font-bold font-sans"
+              href="#"
+            >
+              اولین کسی باش که از تخفیف‌ها باخبر میشه
+            </a>
+
+            <input
+              class="lg:w-full w-[90%] mx-auto h-10.5 bg-[#7A7A7A] text-[#E0E0E0] font-bold font-sans border text-[14px] border-[#F5F5F5] pr-3"
+              type="email"
+              placeholder="ایمیل"
+            >
+
+            <input
+              class="lg:w-full w-[90%] mx-auto h-10.5 bg-[#7A7A7A] text-[#E0E0E0] font-bold font-sans border text-[14px] border-[#F5F5F5] pr-3"
+              type="text"
+              placeholder="نام شما"
+            >
+
+            <button class="lg:w-full w-[90%] mx-auto h-10.5 text-[16px] font-bold font-sans text-center border border-[#F5F5F5] text-[#F5F5F5]">
+              اشتراک
+            </button>
+
+          </div>
+
+
+          <!-- about -->
+          <div class="flex flex-col gap-y-4 lg:mr-20 md:mr-20 xl:mr-15 mr-5">
+
+            <a class="lg:text-[18px] text-[15px] font-bold font-sans text-[#F5F5F5] mb-2" href="#">
+              درباره لیلیان
+            </a>
+
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">اتاق خبر لیلیان</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">همکاری با ما</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">تماس با ما</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">درباره ما</p>
+
+          </div>
+
+
+          <!-- customer service -->
+          <div class="flex flex-col gap-y-4 lg:mr-20 md:mr-20 xl:mr-15 mr-5">
+
+            <a class="lg:text-[18px] text-[15px] font-bold font-sans text-[#F5F5F5] mb-2" href="#">
+              خدمات مشتریان
+            </a>
+
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">پاسخ به سوالات متداول</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">شرایط استفاده</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">حریم خصوصی</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">گزارش باگ</p>
+
+          </div>
+
+
+          <!-- shopping guide -->
+          <div class="flex flex-col gap-y-4 lg:mr-20 md:mr-5 xl:mr-15 mr-4">
+
+            <a class="lg:text-[18px] text-[15px] font-bold font-sans text-[#F5F5F5] mb-2" href="#">
+              راهنمای خرید از لیلیان
+            </a>
+
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">خرید قسطی</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">نحوه ثبت سفارش</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">رویه ارسال سفارش</p>
+            <p class="text-[14px] font-bold font-sans text-[#CCCCCC]">شیوه های پرداخت</p>
+
+          </div>
+
+
+          <!-- social media -->
+          <div class="flex flex-col gap-y-6 lg:mr-17 xl:mr-15 md:mr-20">
+
+            <img src="./src/images/footer/Logo (2).png" alt="Logo">
+
+            <div class="flex flex-row gap-x-2">
+
+              <img src="./src/images/footer/linkedin in.png" alt="linkdin">
+              <img src="./src/images/footer/instagram.png" alt="instagram">
+              <img src="./src/images/footer/pinterest p.png" alt="pinterest">
+              <img src="./src/images/footer/twitter.png" alt="twitter">
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <!-- footer -->
+
+  </div>
+</div>
+
+
+<!-- Swiper -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@14.3.0/swiper-bundle.min.js"></script>
+
+<script>
+  // Women's slider
+  const swiper = new Swiper(".mySwiper", {
+    slidesPerView: 1,
+    slidesPerGroup: 1,
+    spaceBetween: 10,
+    loop: true,
+    speed: 1000,
+
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+
+    breakpoints: {
+      640: {
+        slidesPerView: 2,
+        slidesPerGroup: 2,
+        spaceBetween: 20,
+      },
+
+      768: {
+        slidesPerView: 3,
+        slidesPerGroup: 3,
+        spaceBetween: 20,
+      },
+    },
+  });
+
+
+  // Second slider
+  const swiper2 = new Swiper(".mySwiper02", {
+    slidesPerView: 1,
+    slidesPerGroup: 1,
+    spaceBetween: 10,
+    loop: true,
+    speed: 1000,
+
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+
+    breakpoints: {
+      640: {
+        slidesPerView: 2,
+        slidesPerGroup: 2,
+        spaceBetween: 20,
+      },
+
+      768: {
+        slidesPerView: 3,
+        slidesPerGroup: 3,
+        spaceBetween: 20,
+      },
+    },
+  });
+</script>
+
+
+ <script>
+  const slider = document.getElementById("product-slider");
+
+  function mobileScroll() {
+    if (window.innerWidth < 768) {
+      slider.style.overflowX = "auto";
+      slider.style.justifyContent = "flex-start";
+    } else if (window.innerWidth < 1024) {
+      slider.style.overflowX = "auto";
+      slider.style.justifyContent = "flex-start";
+    } else {
+      slider.style.overflowX = "hidden";
+      slider.style.justifyContent = "center";
+    }
+  }
+
+  mobileScroll();
+
+  window.addEventListener("resize", mobileScroll);
+</script>
+
+</body>
+</html>

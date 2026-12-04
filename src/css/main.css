@@ -1,1 +1,11 @@
 @import "tailwindcss";
+@font-face{
+    font-family:IranSans;
+    src: url(../fonts/Iranian\ Sans.ttf);
+
+}
+@plugin "daisyui";
+
+@theme{
+    --font-sans: IranSans;
+}
